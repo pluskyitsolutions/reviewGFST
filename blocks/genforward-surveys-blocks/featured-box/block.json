@@ -1,0 +1,9 @@
+{
+  "apiVersion": 3,
+  "name": "genforward-surveys/notice-block",
+  "title": "Notice Block",
+  "category": "text",
+  "editorScript": "file:./index.js",
+  "style": "file:./style.css",
+  "editorStyle": "file:./editor.css"
+}

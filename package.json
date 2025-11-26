@@ -1,0 +1,18 @@
+{
+  "name": "genforward-surveys",
+  "version": "1.0.0",
+  "description": "=== GenForward Surveys === Contributors: Ahsan Rehman Tested up to: 6.4 Requires at least: 6.4 Requires PHP: 7.4 Version: 100.0 License: GPLv2 or later License URI: http://www.gnu.org/licenses/gpl-2.0.html Copyright: Ahsan Rehman",
+  "main": "index.js",
+  "scripts": {
+    "build": "tailwindcss -i ./src/css/input.css -o ./assets/css/style.css --minify",
+    "watch": "tailwindcss -i ./src/css/input.css -o ./assets/css/style.css --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "autoprefixer": "^10.4.22",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.18"
+  }
+}
